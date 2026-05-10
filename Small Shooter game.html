@@ -1,0 +1,1 @@
+<pre id=o></pre><script>x=b=4;e=s=0;t=600;onkeydown=k=>{c=k.keyCode;t<1?c==32&&location.reload():(x+=c==68,x-=c==65,x=x+8&7,c==32&&(b=x,b==e&&(s++,e=t&7)))};setInterval(()=>o.innerText=--t<1?'END S:'+s:`S:${s} T:${(t+9)/10|0}\n${' '.repeat(e)}V\n${' '.repeat(b)}|\n${' '.repeat(x)}A`,100)</script>
